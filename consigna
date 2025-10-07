@@ -1,0 +1,19 @@
+Objetivos de Aprobación Directa (Calificación de 6 a 10 puntos):
+
+Título: Gestión de Sucursales en Python
+Descripción: Crea un programa en Python que maneje dos estructuras paralelas:
+     Una lista de nombres de productos.
+     Una matriz de precios donde cada fila representa un producto y cada columna representa el precio
+    en diferentes tiendas (Tienda1, Tienda2 y Tienda3).
+
+El programa debe mostrar un Menú con las siguientes Opciones:
+    1. Solicitar al usuario una Tienda y Listar los productos con los nombres y precios correspondientes.
+    1. Mostrar el producto con el precio más alto y el más bajo de todas las tiendas.
+    2. Mostrar los productos ordenados por su precio promedio de menor a mayor.
+    
+El programa debe funcionar de manera paralela, es decir, la lista de nombres de productos y la matriz de
+precios deben mantenerse sincronizadas en todo momento.
+Nota: Pueden utilizarse funciones propias.
+Todo ingreso de dato debe ser validado.
+Todo debe estar claramente comentado/documentado.
+Debe respetar las reglas de estilo.
